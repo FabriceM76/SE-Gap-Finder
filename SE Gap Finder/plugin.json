@@ -1,0 +1,16 @@
+{
+  "apiVersion": 1,
+  "name": "Find uncovered speech (gaps)",
+  "description": "Checks the video's audio for speech that no cue covers, bookmarks every cue to fix with a note (missing lines first), and opens a visual report. Works for subtitles in any language (detection uses the audio, not the text); tested with subtitles in Spanish, English, French, German, Italian, Portuguese, Hebrew, Dutch, Russian, Greek, Turkish, Polish, Norwegian, Swedish, Danish, Japanese, Chinese and Korean. © 2026 Fabrice B. MOUVEAU, MIT License.",
+  "version": "1.4.0",
+  "author": "Fabrice B. MOUVEAU",
+  "menu": "Tools",
+  "shortcut": "Control+Alt+G",
+  "minSeVersion": "5.4.0",
+  "icon": "icon.png",
+  "executables": {
+    "windows": "SeGapFinder.exe",
+    "macos": "SeGapFinder.sh",
+    "linux": "SeGapFinder.sh"
+  }
+}

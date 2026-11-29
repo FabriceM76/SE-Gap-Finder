@@ -1,0 +1,15 @@
+{
+  "apiVersion": 1,
+  "name": "Remove gap bookmarks",
+  "description": "Removes the [GAP] bookmarks added by 'Find uncovered speech (gaps)'. Your own bookmarks are kept. © 2026 Fabrice B. MOUVEAU, MIT License.",
+  "version": "1.4.0",
+  "author": "Fabrice B. MOUVEAU",
+  "menu": "Tools",
+  "minSeVersion": "5.4.0",
+  "icon": "icon.png",
+  "executables": {
+    "windows": "SeGapFinderClear.exe",
+    "macos": "SeGapFinderClear.sh",
+    "linux": "SeGapFinderClear.sh"
+  }
+}
